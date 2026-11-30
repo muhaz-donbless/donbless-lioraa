@@ -1,1 +1,20 @@
-{}
+{
+  "creator-4": {
+    "creatorId": "creator-4",
+    "creatorName": "Smart BM",
+    "products": [
+      {
+        "name": "Sunking",
+        "image": "https://raw.githubusercontent.com/muhaz-donbless/donbless-lioraa/main/uploads/recommendations/creator-4-023269d1-49ff-472b-ab19-2bc1753240a4-product-1.jpg",
+        "imagePath": "uploads/recommendations/creator-4-023269d1-49ff-472b-ab19-2bc1753240a4-product-1.jpg"
+      },
+      {
+        "name": "Dwele",
+        "image": "https://raw.githubusercontent.com/muhaz-donbless/donbless-lioraa/main/uploads/recommendations/creator-4-023269d1-49ff-472b-ab19-2bc1753240a4-product-2.jpg",
+        "imagePath": "uploads/recommendations/creator-4-023269d1-49ff-472b-ab19-2bc1753240a4-product-2.jpg"
+      }
+    ],
+    "reward": 4950,
+    "updatedAt": "2026-11-30T10:11:37.155Z"
+  }
+}
