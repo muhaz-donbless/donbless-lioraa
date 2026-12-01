@@ -1,12 +1,12 @@
 {
   "paymentAmount": 9500,
   "paymentMethods": {
-    "paga": true,
-    "manualBank": false
+    "paga": false,
+    "manualBank": true
   },
   "manualBank": {
-    "accountNumber": "0763555490",
-    "bankName": "Paga",
+    "accountNumber": "6677375610",
+    "bankName": "Palmpay",
     "accountName": "DONBLEZZ"
   },
   "adminName": "Donbless"
